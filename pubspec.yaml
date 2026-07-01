@@ -1,0 +1,37 @@
+name: caja_herramientas
+description: App multiuso - Caja de Herramientas
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  http: ^1.2.0
+  url_launcher: ^6.2.5
+  audioplayers: ^6.0.0
+  flutter_html: ^3.0.0-beta.2
+  cached_network_image: ^3.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/me.jpg"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/toolbox.jpg
+    - assets/young.jpg
+    - assets/adult.jpg
+    - assets/elder.jpg
+    - assets/me.jpg

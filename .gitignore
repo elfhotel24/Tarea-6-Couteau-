@@ -1,0 +1,18 @@
+# Flutter
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+pubspec.lock
+*.iml
+*.iws
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.log
+*.lock
+*.pid
+*.seed
